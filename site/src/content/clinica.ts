@@ -166,6 +166,11 @@ export const clinica = {
       resposta:
         "Pelo WhatsApp (61) 98320-7411 ou pelo botão “Agendar avaliação” aqui do site. Você conta o que está sentindo, escolhe o melhor período e a gente combina o horário.",
     },
+    {
+      pergunta: "Qual é o Instagram oficial da clínica?",
+      resposta:
+        "O perfil oficial é @nc_fisioterapia_. A NC Fisioterapia fica na Vila Juracy, em Luziânia (GO), com atendimento da fisioterapeuta Natácia Costa (CREFITO 350597-F).",
+    },
   ] as Pergunta[],
 
   // Fotos reais da clínica. Nunca foto de paciente sem autorização escrita.
@@ -331,7 +336,7 @@ export const textos = {
     horario: "Horário",
     navegacao: "Navegação",
     redes: "Redes",
-    instagram: "Instagram",
+    instagram: "Instagram: @nc_fisioterapia_",
     responsavel: "Responsável técnico",
     direitos: "Todos os direitos reservados.",
     voltarTopo: "Voltar ao topo",
