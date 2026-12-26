@@ -122,7 +122,7 @@ export const clinica = {
     /** Domínio final, com https://, sem barra no fim. */
     dominio: "https://ncfisioterapia.com.br",
     /** Data da última mudança de conteúdo (AAAA-MM-DD): vai no <lastmod> do sitemap. */
-    atualizadoEm: "2026-11-25",
+    atualizadoEm: "2026-12-26",
     /** Opcional. Ex.: "Site por Fulano". */
     creditoDesenvolvedor: "[A CONFIRMAR]",
   },
@@ -191,7 +191,7 @@ export const textos = {
   seo: {
     titulo: "Fisioterapia em Luziânia | NC Fisioterapia – Natácia Costa",
     descricao:
-      "Clínica de fisioterapia na Vila Juracy, em Luziânia (GO). Avaliação individual, reabilitação pós-cirúrgica e plano de tratamento com a fisioterapeuta Natácia Costa. Agende pelo WhatsApp.",
+      "Clínica de fisioterapia na Vila Juracy, Luziânia (GO). Avaliação individual e reabilitação pós-cirúrgica com Natácia Costa. Agende pelo WhatsApp.",
     /** Entra no JSON-LD (schema.org). */
     descricaoSchema:
       "Clínica de fisioterapia em Luziânia (GO), na Vila Juracy, com atendimento da fisioterapeuta Natácia Costa (CREFITO 350597-F). Avaliação individual, plano de tratamento personalizado e reabilitação pós-cirúrgica.",
