@@ -1,4 +1,6 @@
-# Site da NC Fisioterapia
+# Manual do site
+
+Como rodar, editar e publicar o site da NC Fisioterapia. A apresentação do projeto está no [README principal](../README.md).
 
 One-page estático (Next.js 16 + TypeScript + Tailwind 4 + GSAP), exportado em `out/`.
 
@@ -9,9 +11,6 @@ cd site
 npm install
 npm run dev          # http://localhost:3000 — campos [A CONFIRMAR] aparecem em amarelo
 ```
-
-> Nesta máquina o Node foi instalado em `~/.local/node`. Se `npm` não for
-> encontrado: `export PATH="$HOME/.local/node/bin:$PATH"`.
 
 ## Comandos
 
@@ -78,7 +77,7 @@ O build falha de propósito se nome/CREFITO voltarem a ficar "[A CONFIRMAR]".
 
 ## Domínio (ncfisioterapia.com.br)
 
-- **Registro:** Registro.br, no CPF ou CNPJ da clínica, com vencimento anual. Renove todo
+- **Registro:** Registro.br, com vencimento anual. Renove todo
   ano para não perder o domínio.
 - **DNS** (no próprio Registro.br, em *Editar zona*):
   - `A` em `ncfisioterapia.com.br` → `185.199.108.153`, `185.199.109.153`,
@@ -87,6 +86,3 @@ O build falha de propósito se nome/CREFITO voltarem a ficar "[A CONFIRMAR]".
     `2606:50c0:8002::153` e `2606:50c0:8003::153`
   - `CNAME` em `www` → `ppedrogomes18.github.io`
 - **HTTPS:** emitido de graça pelo GitHub (*Settings → Pages → Enforce HTTPS*).
-
-A versão antiga em https://nc-fisioterapia.vercel.app pode ser apagada na Vercel depois
-que o domínio estiver no ar.
